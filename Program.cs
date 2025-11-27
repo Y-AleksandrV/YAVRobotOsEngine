@@ -59,9 +59,9 @@ namespace YAVConsole
 
             for (int i = 0; i < contlevels; i++)// Цикл для вывода всех ценовых уровней на консоль
             {
-                Console.WriteLine(levels[i]);// Вывод i-го элемента списка уровней
+                Console.WriteLine(levels[i]);// Вывод i-го элемента списка уровней khafdhhgfhgdfhgkhfg
             }
-            Console.WriteLine("Количество элементов в списке:"+levels.Count.ToString());// Вывод количества элементов в списке уровней
+            Console.WriteLine("Количество элементов в списке:"+levels.Count.ToString());// Вывод количества элементов в списке уровней 
         }
     }
 }
